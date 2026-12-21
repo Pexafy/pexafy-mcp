@@ -24,6 +24,8 @@
   <a href="https://github.com/Pexafy/pexafy-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-22c55e" alt="MIT licence"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pexafy-pexafy-mcp-9062cac3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pexafy-pexafy-mcp-9062cac3)
+
 <br>
 
 ## Ask. Choose together. Put them to work.
